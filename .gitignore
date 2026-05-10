@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv1/
+.venv/
+venv/
+
+# Environment variables (contains API keys)
+.env
+
+# IDE
+.idea/
+
+# Local data
+local_qdrand/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Scripts
+push_to_github.bat
